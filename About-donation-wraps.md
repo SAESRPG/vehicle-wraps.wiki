@@ -26,7 +26,7 @@ Allowed image resolutions are: 256x256, 512x512
 
 ## Photoshop templates for designing
 
-[Download latest HERE (Release_June-27-2024.zip)](Release_June-27-2024.zip) (June 27 2024)
+[Download latest HERE (Release_June-27-2024.zip)](https://saesrpg.uk/custom/wraps/Release_June-27-2024.zip) (June 27 2024)
 
 | ID  | GTA Name          | Description           |
 |-----|-----------------|---------------------|
