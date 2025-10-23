@@ -2,10 +2,12 @@
 
 ## What's the difference between the two rewards?
 
-* Generic wraps are nonspecific textures such as Patterns and Gradients. [Some examples of our generic wraps (outdated)](https://imgur.com/a/oVbpnY4). 5 donation points
-* Custom wraps are made from templates, allowing one to paint detail e.g. gang logo only on doors, or see [this](https://img.gta5-mods.com/q75/images/sons-of-anarchy-gang-burrito-replace/9b2c45-1.png). 10 donation points
+* Generic wraps are nonspecific textures such as Patterns and Gradients. [Some examples of our generic wraps (outdated)](https://imgur.com/a/oVbpnY4).
+> Generic wraps are 5 donation points each
+* Custom wraps are made from templates, allowing one to paint detail e.g. gang logo only on doors, or see [this](https://img.gta5-mods.com/q75/images/sons-of-anarchy-gang-burrito-replace/9b2c45-1.png).
+> Custom wraps are 10 donation points each
 
-How to request your wrap:
+## How to request your wrap
 
 Generic and custom wraps can be requested right away on our [donation wrap tracker](https://github.com/saesrpg/donation-vehicle-wraps/issues) in any image format.
 
